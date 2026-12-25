@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the working paper."
+title: "Inflation and Economic Growth in Developing Economies: A Nonlinear Panel Data Analysis"
+type: software
+authors:
+  - family-names: Awuah
+    given-names: Eugene Kwesi
+preferred-citation:
+  type: unpublished
+  title: "Inflation and Economic Growth in Developing Economies: A Nonlinear Panel Data Analysis"
+  authors:
+    - family-names: Awuah
+      given-names: Eugene Kwesi
+  year: 2026
+  notes: "Independent working paper."
